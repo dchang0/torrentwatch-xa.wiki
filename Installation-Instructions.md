@@ -54,3 +54,7 @@ chown www-data:www-data rss_cache
 chown www-data:www-data tvdb_cache
 
 Copy config.php.dist to config.php and edit the config files location
+
+
+mkdir -p /var/torrentwatch-xa/downloads
+chown -R www-data:www-data /var/torrentwatch-xa
