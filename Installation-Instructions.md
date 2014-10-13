@@ -64,3 +64,13 @@ username: transmission
 password: transmission
 
 Default download path for Debian is /var/lib/transmission-daemon/downloads
+
+Configure transmission-daemon to allow web access
+vi /var/lib/transmission-daemon/info/settings.json
+Change the line
+
+"rpc-whitelist-enabled": true,
+
+to
+
+"rpc-whitelist-enabled": false,
