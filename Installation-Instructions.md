@@ -42,7 +42,9 @@ Debian 7.5 Installation Instructions
 
 Install Debian from netinstall ISO with just Web Server and Standard System Utilities selected.
 
-apt-get install transmission
+sudo -s
+apt-get install transmission-daemon
+service transmission-daemon start
 
 apt-get install php5
 service apache2 restart
