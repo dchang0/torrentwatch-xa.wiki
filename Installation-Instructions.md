@@ -53,3 +53,5 @@ firewall-cmd --reload
 Copy contents of torrentwatch-xa tarball to /usr/share/httpd/torrentwatch-xa
 
 For SELINUX, tag the files with proper context
+
+chcon -t httpd_sys_rw_content etc
