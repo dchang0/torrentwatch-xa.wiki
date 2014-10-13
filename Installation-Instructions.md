@@ -72,3 +72,10 @@ chcon -t httpd_sys_rw_content [path to config files]
 chcon -t httpd_sys_rw_content [path to rss_cache]
 chcon -t httpd_sys_rw_content [path to tvdb_cache]
 
+
+
+Set up default downloads folder
+
+mkdir -p /mnt/Media/Downloads
+chown -R [httpd process user] /mnt/Media
+(SELINUX context change may be necessary.) 
