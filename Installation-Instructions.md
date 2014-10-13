@@ -2,7 +2,7 @@ This section is cloned straight from the original torrentwatch-x project on Goog
 
 ***
 
-Dependencies
+# Dependencies
 A web server with php support
 php5 with json enabled
 php-curl (highly recommended)
@@ -10,7 +10,7 @@ php-iconv (highly recommended)
 Transmission (Tested with 1.7x, 1.8x, 1.9x and 2.xx)
 Versions reported not to work: 1.34, 1.51
 Working MTA if you wan't to get warnings and errors by mail.
-Introduction
+# Introduction
 Copy all files to a directory where you web server can read them.
 copy $docroot/web/php/config.php.dist to $docroot/web/php/config.php and open it.
 Configure your web server so it points to $docroot/web/.
