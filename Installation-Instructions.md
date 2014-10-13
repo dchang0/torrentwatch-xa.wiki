@@ -59,3 +59,7 @@ chown [httpd process user] [path to config files]
 For SELINUX, tag the files with proper context
 
 chcon -t httpd_sys_rw_content [path to config files]
+
+Install PHP packages
+yum install php
+yum install php-process
