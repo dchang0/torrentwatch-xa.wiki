@@ -43,6 +43,12 @@ New Installation Instructions on CentOS 7 (WORK IN PROGRESS)
 Install Apache httpd web server
 
 yum install httpd
+
+Install PHP packages
+yum install php
+yum install php-process
+
+Start up httpd
 /bin/systemctl start httpd.service
 
 Open port 80 on firewall
@@ -60,6 +66,3 @@ For SELINUX, tag the files with proper context
 
 chcon -t httpd_sys_rw_content [path to config files]
 
-Install PHP packages
-yum install php
-yum install php-process
