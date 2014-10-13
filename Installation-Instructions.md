@@ -62,7 +62,13 @@ Set up config folder:
 mkdir [path to config files specified in config.php]
 chown [httpd process user] [path to config files]
 
-For SELINUX, tag the files with proper context
+chown [httpd process user] [path to rss_cache]
+chown [httpd process user] [path to tvdb_cache]
+
+For SELINUX, tag the folders with proper context
 
 chcon -t httpd_sys_rw_content [path to config files]
+
+chcon -t httpd_sys_rw_content [path to rss_cache]
+chcon -t httpd_sys_rw_content [path to tvdb_cache]
 
