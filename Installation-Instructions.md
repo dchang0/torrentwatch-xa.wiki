@@ -38,44 +38,17 @@ You're done! now go to the url corresponding with your webserver/vhost config.
 
 ***
 
-New Installation Instructions on CentOS 7 (WORK IN PROGRESS)
+Debian 7.5 Installation Instructions
 
-Install Apache httpd web server
+Install Debian from netinstall ISO with just Web Server and Standard System Utilities selected.
 
-yum install httpd
+apt-get install transmission
 
-Install PHP packages
-yum install php
-yum install php-process
+apt-get install php5
+service apache2 restart
 
-Start up httpd
-/bin/systemctl start httpd.service
+Unpack tarball into /var/www
 
-Open port 80 on firewall
-
-firewall-cmd --zone=public --add-service=http --permanent
-firewall-cmd --reload
-
-Copy contents of torrentwatch-xa tarball to /usr/share/httpd/torrentwatch-xa
-
-Set up config folder:
-mkdir [path to config files specified in config.php]
-chown [httpd process user] [path to config files]
-
-chown [httpd process user] [path to rss_cache]
-chown [httpd process user] [path to tvdb_cache]
-
-For SELINUX, tag the folders with proper context
-
-chcon -t httpd_sys_rw_content [path to config files]
-
-chcon -t httpd_sys_rw_content [path to rss_cache]
-chcon -t httpd_sys_rw_content [path to tvdb_cache]
-
-
-
-Set up default downloads folder
-
-mkdir -p /mnt/Media/Downloads
-chown -R [httpd process user] /mnt/Media
-(SELINUX context change may be necessary.) 
+chown www-data:www-data etc
+chown www-data:www-data rss_cache
+chown www-data:www-data tvdb_cache
