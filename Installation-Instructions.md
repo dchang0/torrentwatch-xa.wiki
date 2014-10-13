@@ -74,3 +74,5 @@ Change the line
 to
 
 "rpc-whitelist-enabled": false,
+
+or set rpc-whitelist to the IPs that you will allow to access the Transmission web interface.
