@@ -49,6 +49,8 @@ service apache2 restart
 
 Unpack tarball into /var/www
 
-chown www-data:www-data etc
+chown www-data:www-data [path to config files]
 chown www-data:www-data rss_cache
 chown www-data:www-data tvdb_cache
+
+Copy config.php.dist to config.php and edit the config files location
