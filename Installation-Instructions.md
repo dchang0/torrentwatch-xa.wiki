@@ -52,6 +52,10 @@ firewall-cmd --reload
 
 Copy contents of torrentwatch-xa tarball to /usr/share/httpd/torrentwatch-xa
 
+Set up config folder:
+mkdir [path to config files specified in config.php]
+chown [httpd process user] [path to config files]
+
 For SELINUX, tag the files with proper context
 
-chcon -t httpd_sys_rw_content [path to config files (etc)]
+chcon -t httpd_sys_rw_content [path to config files]
