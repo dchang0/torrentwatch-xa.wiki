@@ -45,7 +45,6 @@ Assuming you have your NIC working with DHCP and IPv4, install Debian from netin
 
 sudo -s
 apt-get install transmission-daemon
-#service transmission-daemon start
 
 apt-get install php5
 service apache2 restart
@@ -67,6 +66,9 @@ password: transmission
 Default download path for Debian is /var/lib/transmission-daemon/downloads
 
 Configure transmission-daemon to allow web access
+
+service transmission-daemon stop
+
 vi /var/lib/transmission-daemon/info/settings.json
 Change the line
 
@@ -77,3 +79,5 @@ to
 "rpc-whitelist-enabled": false,
 
 or set rpc-whitelist to the IPs that you will allow to access the Transmission web interface.
+
+service transmission-daemon start
