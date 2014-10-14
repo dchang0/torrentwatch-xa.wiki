@@ -40,11 +40,12 @@ You're done! now go to the url corresponding with your webserver/vhost config.
 
 Debian 7.5 Installation Instructions
 
-Install Debian from netinstall ISO with just Web Server and Standard System Utilities selected.
+
+Assuming you have your NIC working with DHCP and IPv4, install Debian from netinstall ISO with just Web Server and Standard System Utilities selected. Optional: install File Server and SSH Server for easier access.
 
 sudo -s
 apt-get install transmission-daemon
-service transmission-daemon start
+#service transmission-daemon start
 
 apt-get install php5
 service apache2 restart
