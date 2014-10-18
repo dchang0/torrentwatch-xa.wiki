@@ -38,5 +38,9 @@ I will be rewriting the engine here to do a better job of parsing torrent titles
 
 (Discussion of the logic behind the engine with the intent of forming pseudo-code.)
 
-Video resolution must be detected before episode number in the case of "MNGFairy Tail S2 - 29480pSub. Spanish6" which is supposed to be Season 2, Episode 29, Resolution 480p.
+##The passes
+
+Do not strip out brackets or other punctuation yet, as they may aid in separating numbers.
+
+Video resolution must be detected before episode number in case another number (episode or season) is squashed against the resolution.
 
