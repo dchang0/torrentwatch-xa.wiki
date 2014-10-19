@@ -40,7 +40,7 @@ I will be rewriting the engine here to do a better job of parsing torrent titles
 
 ##The passes
 
-Do not strip out brackets or other punctuation yet, as they may aid in separating numbers, OR go ahead and replace them all with spaces or some single character.
+Do not strip out brackets or other punctuation yet, as they may aid in separating numbers, OR go ahead and replace any symbol that separates two numbers or two letters with a space to keep the separation and strip out any symbols that have either a space or a period on at least one side.
 
 Video resolution must be detected before episode number in case another number (episode or season) is squashed against the resolution.
 
