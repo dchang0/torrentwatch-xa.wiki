@@ -38,7 +38,7 @@ I will be rewriting the engine here to do a better job of parsing torrent titles
 
 (Discussion of the logic behind the engine with the intent of forming pseudo-code.)
 
-##The passes
+If "Vol" or "Volume" is mentioned, assume it is manga unless a video resolution is detected.
 
 Video resolution must be detected before episode number in case another number (episode or season) is squashed against the resolution.
 
@@ -47,3 +47,14 @@ Specific resolution trumps generic ones, but allow for matching of generic ones 
 Anime-style episode numbering trumps date-like numbers.
 
 Season + Episode number trumps dates.
+
+If there is only one number in a line that is not a video resolution and is not preceded by Season or some abbreviation of Season, assume it is an anime-style episode number unless it is a four-digit year that makes sense (dates starting after invention of motion pictures).
+
+Two numbers in a sequence:
+If preceded by "Seasons", assume it is range of seasons.
+If preceded by "Season" or abbreviation thereof, assume it is "Season - Episode"
+"Number - Number" is probably "Season - Episode" or "Year - Episode".
+"Number Number" is probably "Season Episode" or "Year Episode".
+Assume that season proceeds episode.
+
+Three numbers in a sequence presents a challenge. Is it YYYY MM DD, MM DD YYYY, date and episode, year and season and episode, etc.? Deduce by checking values.
