@@ -38,6 +38,9 @@ I will be rewriting the engine here to do a better job of parsing torrent titles
 
 (Discussion of the logic behind the engine with the intent of forming pseudo-code.)
 
+Store anime-style episode numbering as Season 0.
+Store dates as Season 0 or Season -1.
+
 If "Vol" or "Volume" is mentioned, assume it is manga unless a video resolution is detected.
 
 Video resolution must be detected before episode number in case another number (episode or season) is squashed against the resolution.
