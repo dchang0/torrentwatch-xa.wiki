@@ -45,7 +45,9 @@ If "Vol" or "Volume" is mentioned, assume it is manga unless a video resolution 
 
 Video resolution must be detected before episode number in case another number (episode or season) is squashed against the resolution.
 
-Specific resolution trumps generic ones, but allow for matching of generic ones (pick the best specific resolution).
+Specific resolution trumps generic ones (aka quality), but allow for matching of generic ones (pick the best specific resolution).
+
+Detect a long specific resolution such as 1280x720p in its entirety as 720p.
 
 Anime-style episode numbering trumps date-like numbers.
 
